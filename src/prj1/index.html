@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Projeto 01</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script type="module" src="./app.js"></script>
+    <div class="container">
+        <canvas id="gl-canvas" width="512" height="512"></canvas>
+        <div id="overlay">
+            <div><b>Info</b></div>
+            <div>Points: <span id="points"></span></div>
+            <div>Curve: <span id="cID"></span></div>
+            <div>t min: <span id="tMin"></span></div>
+            <div>t max: <span id="tMax"></span></div>
+            <div>Coefs: [<span id="coefs"></span>]</div>
+        </div>
+        <div id="overlay-bottom">
+            <div><b>Keys</b></div>
+            <div>'h' - Toggle this panel<span id="panel"></span></div>
+            <div>'1' : Curve 1<span id="c1"></span></div>
+            <div>'2' : Curve 2<span id="c2"></span></div>
+            <div>'3' : Curve 3<span id="c3"></span></div>
+            <div>'4' : Curve 4<span id="c4"></span></div>
+            <div>'5' : Curve 5<span id="c5"></span></div>
+            <div>'6' : Curve 6<span id="c6"></span></div>
+            <div>'7' : Curve 7<span id="c7"></span></div>
+            <div>'8' : Curve 8<span id="c8"></span></div>
+            <div>'+' : Increase points <span id="incPnt"></span></div>
+            <div>'-' : Decrease points <span id="decPnt"></span></div>
+            <div>'↑' : Increase coefficient<span id="incCoef"></span></div>
+            <div>'↓' : Decrease coefficient<span id="decCoef"></span></div>
+            <div>'←' : Choose previous coefficient<span id="prevCoef"></span></div>
+            <div>'→' : Choose next coefficient<span id="nxtCoef"></span></div>
+            <div>'&UpArrowBar;' : Increase upper limit<span id="incLim"></span></div>
+            <div>'&DownArrowBar;' : Decrease upper limit<span id="decLim"></span></div>
+            <div>' ' : Toggle Animation<span id="tglAnmt"></span></div>
+            <div>'r' : Reset coefficients<span id="reset"></span></div>
+            <div>'p' : Toggle Line/Points<span id="tglLnPt"></span></div>
+        </div>
+    </div>
+</body>
+
+</html>
